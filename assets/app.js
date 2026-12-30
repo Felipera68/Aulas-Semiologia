@@ -329,9 +329,22 @@
   }
 
   // ---------- caso clínico guiado com alternativas (etapas em ordem cronológica) ----------
+  // Perguntas no formato {alts, erradas}: a 1ª alternativa é a correta e erradas[i] explica alts[i+1].
+  // Converte para o formato comum, girando a posição para a correta não ficar sempre em "A".
+  function normalizarPergunta(p, ordem) {
+    if (!p.alts) return p;
+    var n = p.alts.length, giro = (ordem * 3) % n, alternativas = [], erradas = {};
+    for (var i = 0; i < n; i++) alternativas[(i + giro) % n] = p.alts[i];
+    for (var j = 1; j < n; j++) erradas["ABCDE".charAt((j + giro) % n)] = p.erradas[j - 1];
+    return { pergunta: p.pergunta, alternativas: alternativas, gabarito: "ABCDE".charAt(giro), justificativa: p.justificativa, erradas: erradas };
+  }
+
   function ligarCaso(a) {
     var c = a.caso;
-    var etapas = c.etapas;
+    var ordem = 0;
+    var etapas = c.etapas.map(function (e) {
+      return { titulo: e.titulo, texto: e.texto, perguntas: e.perguntas.map(function (p) { return normalizarPergunta(p, ++ordem); }) };
+    });
     var k = 0;
     var acertos = 0, total = 0;
     var respondidas = {};

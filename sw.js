@@ -1,4 +1,4 @@
-const VERSAO = 'semiologia-v16';
+const VERSAO = 'semiologia-v17';
 const CASCA = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/app.js',
