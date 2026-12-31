@@ -78,6 +78,7 @@
       "<div class='grid'>" +
         "<a class='card' href='#/semiologia'><h3>Semiologia</h3><p>Aulas de semiologia osteomioarticular, tegumentar e GU.</p></a>" +
         "<a class='card' href='#/agressao'><h3>Agressão e Defesa</h3><p>Professores Thiago, Gilmar e Natália.</p></a>" +
+        "<a class='card' href='fbx/'><h3>FBX Intelligence</h3><p>Nova plataforma: todas as aulas do 2º ao 4º semestre.</p></a>" +
       "</div>";
   }
 
