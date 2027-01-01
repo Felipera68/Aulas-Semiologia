@@ -1,54 +1,18 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Semiologia · Plataforma de estudo</title>
+  <title>FBX Intelligence</title>
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1f4960">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Semiologia">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=15">
+  <script>
+    // Entrada única: FBX Intelligence. Links antigos de aula continuam funcionando.
+    var aula = /^#\/aula\/([\w-]+)/.exec(location.hash)
+    location.replace('fbx/' + (aula ? '#/aulas/' + aula[1] : ''))
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=fbx/"></noscript>
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#/">Semiologia <span>· estudo</span></a>
-    <nav><a href="#/">Aulas</a><a href="#/desempenho">Desempenho</a><a href="fbx/">FBX Intelligence</a></nav>
-  </header>
-
-  <main id="app" class="wrap">
-    <noscript>Ative o JavaScript para usar a plataforma.</noscript>
-  </main>
-
-  <footer class="foot">Material de uso pessoal de estudo. Imagens e textos dos slides do professor, citados nas questões.</footer>
-
-  <script src="data/aulas.js"></script>
-  <script src="data/aula-08.js?v=19"></script>
-  <script src="condutas/aula-08.js?v=14"></script>
-  <script src="data/aula-06.js?v=16"></script>
-  <script src="condutas/aula-06.js?v=6"></script>
-  <script src="data/aula-06-1.js?v=18"></script>
-  <script src="condutas/aula-06-1.js?v=6"></script>
-  <script src="data/aula-07.js?v=17"></script>
-  <script src="condutas/aula-07.js?v=10"></script>
-  <script src="data/aula-07-1.js?v=15"></script>
-  <script src="condutas/aula-07-1.js?v=10"></script>
-  <script src="data/aula-08-1.js?v=15"></script>
-  <script src="condutas/aula-08-1.js?v=8"></script>
-  <script src="data/aula-09.js?v=15"></script>
-  <script src="condutas/aula-09.js?v=8"></script>
-  <script src="data/aula-09-2.js?v=16"></script>
-  <script src="condutas/aula-09-2.js?v=8"></script>
-  <script src="data/aula-09-1.js?v=14"></script>
-  <script src="condutas/aula-09-1.js?v=8"></script>
-  <script src="data/simulado-joao.js?v=5"></script>
-  <script src="data/imuno-thiago.js?v=6"></script>
-  <script src="data/imuno-prova.js?v=5"></script>
-  <script src="data/farma-gilmar.js?v=7"></script>
-  <script src="data/manobras.js?v=2"></script>
-  <script src="data/natalia.js?v=10"></script>
-  <script src="assets/app.js?v=46"></script>
-<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script>
-</body>
+<body><p><a href="fbx/">Entrar na FBX Intelligence</a></p></body>
 </html>

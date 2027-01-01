@@ -1,7 +1,7 @@
 {
-  "name": "Semiologia · Plataforma de estudo",
-  "short_name": "Semiologia",
-  "start_url": "./index.html#/",
+  "name": "FBX Intelligence",
+  "short_name": "FBX",
+  "start_url": "./fbx/",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4efe6",
